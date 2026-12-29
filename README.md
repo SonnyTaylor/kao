@@ -101,3 +101,7 @@ DECtalk (9 voices) and the Votrax chip's ROM (3 voices) are left out, because th
 [Chimera](https://github.com/jamesondh/chimera-vocal-synth) by Jameson Hodge, [Kokoro](https://github.com/thewh1teagle/kokoro-onnx), [Piper](https://huggingface.co/rhasspy/piper-voices), [eSpeak NG](https://github.com/espeak-ng/espeak-ng), sam-js, the Votrax emulator by Chris Castaldi, and [three.js](https://threejs.org).
 
 Kao is a fan project. It isn't affiliated with M5Stack or Luwu Dynamics.
+
+## Licence
+
+Kao's own code is [MIT](LICENSE). The bundled and downloaded voices keep their own licences, and some are stricter. See [the voice notes](server/engines/README.md).
