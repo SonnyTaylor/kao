@@ -1,0 +1,10 @@
+node_modules/
+.venv/
+__pycache__/
+server/cache/
+web/dist/
+core/build/
+models/
+# old speech engines you may use but probably not pass on; see server/engines/README.md
+server/engines/dectalk/
+server/engines/votrax/*.bin

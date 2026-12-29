@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+httpx
+piper-tts
+kokoro-onnx
+espeakng-loader
+ziglang

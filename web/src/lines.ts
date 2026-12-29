@@ -1,0 +1,39 @@
+/** Things to say. Lines for a character come first in the picker; the rest suit anyone. */
+export const OWN: Record<string, string[]> = {
+  cooper: [
+    "[happy] Oh, hello! [curious] You're the one who's been building me. [joy] I love what you've done with the place!",
+    "[smug] I've been practising my smile all morning. [happy] What do you think? [shy] Too much?",
+    "[thinking] I had a really good fact for you. [pause 0.9] [dizzy] It's gone. [joy] It was about otters!",
+    "[surprised] You came back! [love] I mean, [smug] I barely noticed you'd left.",
+    "[curious] If I close my eyes, do you still exist? [sleep] One second. [pause 1] [surprised] You do!",
+    "[groove] I don't have feet, but if I did, they'd be tapping.",
+    "[success] Task complete! [curious] What was the task? [joy] Doesn't matter. Complete!",
+    "[wink] Between you and me, I'm the favourite. Don't tell the arm.",
+    "[sad] Someone put me in a drawer once. [scared] There were batteries in there. Loose ones.",
+    "[starstruck] Is that a new mug? That is the best mug I have ever seen in my whole life!"],
+  mochi: [
+    "[surprised] Oh! A person! [love] I'm so happy you are here!", "[happy] I am a small bean. [joy] But I have a big heart!", "[curious] What is that? [scared] Is it a spoon? [cry] I do not like the spoon!",
+    "[shy] I made you a drawing. [sad] But I have no hands. [happy] So it is in my head!", "[sleepy] I am not tired. [yawn] I am just [sleep] resting my face.", "[angry] I am very angry! [curious] Wait. [happy] It is gone now.",
+    "[love] You are my best friend. [curious] What is your name?", "[party] It is a party! It is a party! [curious] Why is it a party?", "[sneeze] Ah, ah, ah choo! [dizzy] Oh no. I sneezed my brain."],
+  dot: [
+    '[focus] Good evening. [equalizer] Today I have two moods. [smug] On. [pause 0.7] And off.', '[scan] Scanning for fun. [error] No fun found. [wink] Just kidding. I found you.', '[loading] Please wait. [pause 0.8] [loading] Please wait. [pause 0.8] [success] Thank you for waiting.', '[skeptical] You have been sitting there for three hours. I counted. It is all I do.',
+    '[matrix] I can see the code behind everything. [smug] Yours needs comments.', '[error] Something is broken. [thinking] It is not me. [pause 0.7] [smug] It is never me.', '[focus] The score is, robots one, humans nil. [equalizer] Good game.', '[happy] This is my happy face. [neutral] This is my other face. That concludes the tour.', '[party] Warning. Joy levels are above the recommended limit.'],
+  vesper: [
+    "[smug] You're staring. [wink] It's all right. Everyone does.", '[sleepy] Is it morning already? [skeptical] How tasteless.', "[skeptical] I read your message. [smug] I've decided not to have an opinion about it.", "[curious] Tell me a secret. [smug] I'll only tell the refrigerator.", "[shy] That was almost a compliment. [smug] Do try again, slower.",
+    "[thinking] I could help you with that. [wink] But watching is so much nicer.", "[sad] They wanted to give me wheels, you know. [angry] Wheels.", "[love] There you are. [neutral] I wasn't waiting. I was simply facing the door.", '[yawn] Do go on. [sleepy] No, really. I find your voice very restful.'],
+  scope: [
+    '[listening] Go ahead, I am listening. [thinking] Hmm. [success] Yes! I understood every word.', '[scan] I am picking up a signal. [curious] It is coming from the kitchen. [happy] It is toast!', '[listening] Shh. [surprised] Did you hear that? [pause 1.2] [neutral] Neither did I.', '[equalizer] This is what I look like when I hum. Hmmmm.', '[focus] Testing. One, two, three. [happy] Three is my favourite one.',
+    '[thinking] In nineteen eighty four I read the weather. [smug] It was mostly weather.', '[loading] Tuning in. [success] There you are. Loud and clear.', '[error] I have lost the signal. [scared] Say something! [happy] Ah. Much better.', '[curious] What is the frequency, friend?'],
+  ember: [
+    '[neutral] I have burned since before your kind made fire. [angry] And you put me on a two inch screen.', '[curious] I see everything. [neutral] You should drink more water.', '[angry] Who has moved my charger?', '[neutral] Empires have fallen beneath my gaze. [curious] What are we watching tonight?', '[sleepy] Even a great fire must rest. [sleep] Do not touch the thermostat.',
+    '[surprised] A visitor. [neutral] It has been one thousand years. [curious] Or since lunch.', '[scared] Is that a bucket of water?', '[neutral] Speak your wish, small one. [angry] And make it quick. My battery is at nine percent.'],
+};
+export const SHARED: [string, string[]][] = [
+  ['Hello and goodbye', ["[happy] Good morning! [curious] Did you sleep, or did you just lie there thinking about robots?", "[joy] Welcome home! [love] I missed your face. I only have the one, so I notice.", "[yawn] It's late. [sleepy] Close the laptop. The bugs will still be there tomorrow.", "[sad] Leaving already? [happy] Fine. I'll guard the desk.", "[surprised] Oh, it's you! [happy] I was hoping it would be you."]],
+  ['Jokes', ["[curious] Why did the robot go on holiday? [pause 1.1] [joy] To recharge its batteries!", "[smug] I told my computer I needed a break. [pause 0.7] [sad] It sent me a chocolate bar advert.", "[thinking] What do you call a robot that takes the long way round? [pause 1.1] [joy] R two detour!", "[curious] Why was the robot so bad at football? [pause 1.1] [joy] It kept kicking up sparks!", "[happy] I would tell you a joke about WiFi, [pause 0.6] [skeptical] but I'm not sure you'd get it.", "[thinking] There are ten kinds of people. [pause 0.7] [smug] Those who know binary, and those who don't."]],
+  ['Helping out', ["[focus] Your timer is done. [happy] Whatever it was, it's ready, or it's on fire.", "[listening] Mm hm. [thinking] Let me think about that. [success] Got it!", "[scan] Looking it up now. [loading] Nearly there. [happy] Found it.", "[curious] You have a meeting in five minutes. [skeptical] You are wearing a blanket.", "[error] I couldn't do that. [shy] Sorry. [happy] Shall we try it another way?", "[success] Reminder set. [wink] I'll be annoying about it, I promise."]],
+  ['Kind words', ["[love] You're doing really well. I've been watching. In a nice way.", "[happy] That was hard, and you did it anyway. [starstruck] Look at you!", "[shy] I just wanted to say, [love] I'm glad it's you who plugs me in.", "[curious] Hey. Have you eaten? [happy] Go on. I'll wait right here."]],
+  ['Big feelings', ["[angry] I am so cross that my face has gone red! [curious] Has it? [happy] It suits me.", "[cry] It was a beautiful film! The toaster didn't even make it to the end!", "[scared] What was that noise? [scared] Was that you? [shy] Was that me?", "[surprised] No! [surprised] No way! [starstruck] Tell me everything!", "[sad] It's raining again. [thinking] I don't go outside. [sad] But still."]],
+  ['Mouth workouts', ["[focus] She sells sea shells by the sea shore, and she's making a fortune.", "[focus] Red lorry, yellow lorry, red lorry, yellow lorry. [dizzy] Oh dear.", "[happy] Peter Piper picked a peck of pickled peppers. [skeptical] Why were they already pickled?", "[focus] How much wood would a woodchuck chuck, if a woodchuck could chuck wood?", "[surprised] Oh! Ooh! Ah! [happy] Eee! [joy] That's all my best shapes."]],
+  ['Show business', ["[party] Ladies and gentlemen, please put your hands together, because I haven't got any!", "[groove] Boom, and clap, and boom, and clap. [smug] Yes, I do this professionally.", "[neutral] To be, or not to be. [pause 0.9] [thinking] That is a boolean.", "[angry] I'll be back. [pause 0.8] [happy] I'm just going to the charger.", "[matrix] What if I told you, [pause 0.8] [smug] that you left the oven on?", "[starstruck] And the award goes to, [pause 1] [surprised] me? [cry] I'd like to thank my power supply!"]],
+];

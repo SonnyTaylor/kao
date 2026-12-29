@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kao, a robot face simulator</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f3a42'/><rect x='7' y='8' width='6' height='10' rx='3' fill='%23c9fff0'/><rect x='19' y='8' width='6' height='10' rx='3' fill='%23c9fff0'/><path d='M11 22q5 4 10 0' stroke='%23c9fff0' stroke-width='2' fill='none' stroke-linecap='round'/></svg>">
+</head>
+<body>
+<div id="stage" aria-hidden="true"></div>
+<section id="screens" hidden>
+  <figure id="figA"><canvas id="cvA"></canvas><figcaption>What the server draws</figcaption></figure>
+  <figure id="figB"><canvas id="cvB"></canvas><figcaption id="capB">What the panel shows</figcaption></figure>
+</section>
+<p id="caption" aria-live="off"></p>
+<header>
+  <h1>Kao</h1>
+  <div id="cast" role="radiogroup" aria-label="Character"></div>
+  <div class="seg" id="robot" role="radiogroup" aria-label="Robot"></div>
+  <div class="seg" id="view" role="radiogroup" aria-label="View"></div>
+  <button id="show" class="main">Watch the show</button>
+</header>
+<aside aria-label="How the picture gets there">
+  <h2>How the face gets to the robot</h2>
+  <div id="modes" role="radiogroup" aria-label="Rendering"></div>
+  <h3 id="wl">WiFi</h3>
+  <div id="links" role="radiogroup" aria-labelledby="wl"></div>
+  <p id="why"></p>
+  <canvas id="tl" aria-label="Timeline of WiFi, chip and screen activity over the last quarter second"></canvas>
+  <dl id="nums"></dl>
+</aside>
+<footer>
+  <div id="exprs" aria-label="Expressions"></div>
+  <form id="say">
+    <label class="v"><span>Voice</span><select id="voice"></select></label>
+    <label class="t"><span id="tlabel">Line to say. Put a mood in brackets, like [happy], to change face, or [pause] to wait.</span><input id="text" autocomplete="off" maxlength="800"></label>
+    <button type="button" id="lines" aria-expanded="false" aria-controls="picker">Pick a line</button>
+    <button type="button" id="any">Surprise me</button>
+    <label class="c" id="askwrap" hidden><input type="checkbox" id="ask"> Let it answer</label>
+    <label class="c"><input type="checkbox" id="spk" checked> Robot speaker</label>
+    <button class="main" id="go">Say it</button>
+  </form>
+  <div id="picker" role="dialog" aria-label="Lines to pick from" hidden></div>
+  <p id="msg" role="status"></p>
+</footer>
+<button id="quit" hidden>Leave the show</button>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
